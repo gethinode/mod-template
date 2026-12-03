@@ -564,3 +564,5 @@ github.com/gethinode/mod-template v0.0.0-20261129111546-aed849d765e7 h1:vMMTJuM6
 github.com/gethinode/mod-template v0.0.0-20261129111546-aed849d765e7/go.mod h1:6ofWqxiQMhTnI8U6mT3FrEUN1UZ0vcUcZyXVIny2CZs=
 github.com/gethinode/mod-template v0.0.0-20261201033828-e97666960985 h1:beAqbk73EORtiAu1At+aayeyqgM0siBeFp3Yktxyzzs=
 github.com/gethinode/mod-template v0.0.0-20261201033828-e97666960985/go.mod h1:6ofWqxiQMhTnI8U6mT3FrEUN1UZ0vcUcZyXVIny2CZs=
+github.com/gethinode/mod-template v0.0.0-20261201200940-7d93644af28d h1:B1hn4Woc7XznTJhBVKWppjh5YPgWQZyj8ZVM7WWr5ac=
+github.com/gethinode/mod-template v0.0.0-20261201200940-7d93644af28d/go.mod h1:6ofWqxiQMhTnI8U6mT3FrEUN1UZ0vcUcZyXVIny2CZs=
